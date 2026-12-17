@@ -69,4 +69,3 @@ Varlık kaynakları ve kullanım notları için [ASSET_LICENSES.md](ASSET_LICENS
 ---
 
 <p align="center">Sessiz bir pencere, uzun bir gece. · <strong>Yağmur</strong></p>
-
