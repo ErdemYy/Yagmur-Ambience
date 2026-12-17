@@ -28,9 +28,9 @@ Yağmur, çalışma sırasında arkada sakin biçimde yaşayan altı sinematik o
 - **Masaüstü odaklı kontrol:** Sistem tepsisi, tam ekran, kısayol, gizli arayüz ve düşük dikkat dağıtma modu.
 - **Profesyonel görsel kimlik:** Yağmur damlalı pencere ikonu, koyu mavi arayüz ve dengeli amber ışık paleti.
 
-## İndirme
+## Çalıştırma
 
-`Release/` klasöründen Windows x64 sürümünü seçin: **Portable** `Yağmur.exe` veya **Kurulum sihirbazı** `Yağmur-Kurulum.exe`. Microsoft Edge WebView2 Runtime gerekir. Kurulumdan sonra uygulama internet bağlantısı olmadan çalışır.
+Kaynak kodunu klonlayıp geliştirme komutlarını çalıştırabilir veya Windows x64 çıktısını yerel `Release/` klasöründen kullanabilirsiniz: **Portable** `Yağmur.exe` ve **Kurulum sihirbazı** `Yağmur-Kurulum.exe`. Microsoft Edge WebView2 Runtime gerekir. Kurulumdan sonra uygulama internet bağlantısı olmadan çalışır.
 
 ## Kısayollar
 
@@ -59,7 +59,7 @@ src/                  React arayüzü, sahne mantığı ve Web Audio miksajı
 public/assets/        Ortam görselleri, sesler, hareket varlıkları ve ikon
 src-tauri/             Tauri 2 Windows kabuğu ve sistem tepsisi
 docs/screenshots/      README ve sürüm dokümantasyonu için görseller
-Release/               Portable uygulama ve Windows kurulum çıktıları
+Release/               Yerel Windows build çıktıları (Git’e dahil edilmez)
 ```
 
 ## Lisans ve krediler
@@ -69,3 +69,4 @@ Varlık kaynakları ve kullanım notları için [ASSET_LICENSES.md](ASSET_LICENS
 ---
 
 <p align="center">Sessiz bir pencere, uzun bir gece. · <strong>Yağmur</strong></p>
+
